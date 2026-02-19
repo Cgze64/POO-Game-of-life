@@ -1,5 +1,7 @@
 # CESI-Projet-POO-25-26 — Conway's Game of Life
 
+This project is for educational purposes only.
+
 ## English
 ### Overview
 Object-oriented C++ implementation of Conway's Game of Life. Two modes: console (exports each iteration to files) and SFML GUI (interactive controls). The grid is toroidal, supports immutable obstacle cells, and reads simple text files for initial states.
